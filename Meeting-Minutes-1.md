@@ -17,10 +17,10 @@ End Time: 11:00 pm
 **Action:**	                                   
 Research Coding Standards
 
-**Allocated team members:	 **    
+Allocated team members: 
 AYR
 
-**Deadline: ** 
+Deadline: 
 06.12.2020                	                            
 
 
