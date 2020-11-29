@@ -1,6 +1,9 @@
 **Date/Location:** 25-November-2020, Discord
+
 Attendees: Dalia Akter (DA), Farjana Rahman Fahima (FRF), Afsana Yeasmin Riza (AYR)
+
 Start Time: 09.45 pm
+
 End Time: 11:00 pm
 
 **Decisions**
