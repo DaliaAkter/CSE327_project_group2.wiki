@@ -14,10 +14,23 @@ End Time: 11:00 pm
 2.Came up with at least one Documentation Tool (two if possible)
 
 
-**Action**	                            **   Allocated team member(s)	**           **Deadline**
+**Action:**	                                   
+Research Coding Standards
 
-Research Coding Standards	                         AYR	                            06.12.2020 
-Documentation Tool	                               DA,FRF                               06.12.2020
+**Allocated team members:	 **    
+AYR
 
+**Deadline: ** 
+06.12.2020                	                            
+
+
+**Action:**
+Documentation Tool	
+                             
+ ** Allocated team members: **                 
+DA, FRF	
+
+**Deadline:**                                                      
+06.12.2020
 
 
