@@ -1,8 +1,17 @@
 **Software Requirements Specification**
+
 for
+
 Online Notes Sharing Site:Notebook
+
 **Prepared by Dalia Akter, Farjana Rahman Fahima,Afsana Yeasmin Riza**
+
 November 20, 2020
+
+
+
+
+
 
 Contents
 
