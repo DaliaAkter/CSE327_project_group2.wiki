@@ -9,6 +9,7 @@ End Time: 11:00 pm
 **Decisions**
 
 1.Python Programming Language is selected for the project.
+
 2.Django is selected as a Framework.
 
 **Actions**
