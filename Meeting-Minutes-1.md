@@ -27,10 +27,10 @@ AYR
 **Action:**
 Documentation Tool	
                              
- ** Allocated team members: **                 
+Allocated team members:                 
 DA, FRF	
 
-**Deadline:**                                                      
+Deadline:                                                      
 06.12.2020
 
 
