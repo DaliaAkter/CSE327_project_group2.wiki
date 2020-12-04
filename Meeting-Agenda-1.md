@@ -2,8 +2,8 @@
 
 **Information**
 
-The next 6-8 weeks, we are going to work on a project.
-We will create account and use git, GitHub wiki’s, Trello, Slack.
+The project topic is " Notes Sharing Site". For the next 6-8 weeks we are going to work on this project.
+Git, GitHub wiki’s, Trello, Slack accounts must be created for team collaboration.
 
 **Decisions to take**
 
