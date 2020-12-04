@@ -15,6 +15,7 @@ End Time: 11:00 pm
 **Actions**
 
 1.Research about at least two coding standards.
+
 2.Came up with at least one Documentation Tool.
 
 
