@@ -1,14 +1,14 @@
 **Date/Location**: 25-November-2020, Discord
 
-**Information Updates/Reminder**
+**Information**
 
 The next 6-8 weeks, we are going to work on a project.
-Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+We will create account and use git, GitHub wiki’s, Trello, Slack.
 
-**Decisions Needed**
+**Decisions to take**
 
-Decision about the programming language that the team will use in the project.
-Decision about the frameworks (for implementation purposes) that the team will use in the project.
+Which programming language we will use in the project.
+Which frameworks (for implementation purposes) we will use in the project.
 
 **General Items**
 
