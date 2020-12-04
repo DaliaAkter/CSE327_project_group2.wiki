@@ -1,21 +1,21 @@
 **Date/Location:** 25-November-2020, Discord
 
-Attendees: Dalia Akter (DA), Farjana Rahman Fahima (FRF), Afsana Yeasmin Riza (AYR)
+Team Members: Dalia Akter (DA), Farjana Rahman Fahima (FRF), Afsana Yeasmin Riza (AYR)
 
 Start Time: 09.45 pm
 
 End Time: 11:00 pm
 
-**Decisions**
+**Decisions taken**
 
-1.Python Programming Language is selected for the project.
+1.Programming Language: Python
 
-2.Django is selected as a Framework.
+2.Framework: Django
 
 **Actions**
 
 1.Research about at least two coding standards.
-2.Came up with at least one Documentation Tool (two if possible)
+2.Came up with at least one Documentation Tool.
 
 
 **Action:**	                                   
