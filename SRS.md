@@ -1,10 +1,13 @@
-**Software Requirements Specification**
+# **Software Requirements Specification**
 
-for
+# **for**
 
-Online Notes Sharing Site:Notebook
+# **Online Notes Sharing Site:Notebook**
 
-**Prepared by Dalia Akter, Farjana Rahman Fahima,Afsana Yeasmin Riza**
+**Prepared by** 
+Dalia Akter-1711120642
+Farjana Rahman Fahima-1721320642
+Afsana Yeasmin Riza-1721267042
 
 November 20, 2020
 
@@ -56,24 +59,24 @@ November 20, 2020
 
 
 
-**Chapter 1**
+# **Chapter 1**
 
-**Introduction**
+## **Introduction**
 
-**1.1   Purpose**
+### **1.1   Purpose**
 
 The purpose of developing this “Online Notes Sharing Site” project is to keep the students and teachers connected through a virtual platform even when they can not reach to the physical platform. The students belonging to different places, unable to attend regular classes get access to notes prepared by the students or faculties. It will provide facility to students to communicate with faculty regarding academics. Student takes notes manually which involves paper work.The manual system gives us less security ,some notes may be lost due to mismanagement.The purpose of this document is to build an online system to manage and share notes to ease the students struggles.
 
 
-**1.2    Intended Audience**
+### **1.2    Intended Audience**
 This website will mainly be used by the students and as well the faculties.
-**1.3      Intended Use**
+### **1.3      Intended Use**
 this website will be used to share notes for different subjects among students and faculties.
-**1.4	Product Scope**
+### **1.4	Product Scope**
 
 This will provide more flexibility in the existing learning platform structures. It provides a means of collabo- rative learning for the students and also promotes the distance learning.
 
-**1.5	Risk Definition**
+### **1.5	Risk Definition**
  
 
 
@@ -81,11 +84,11 @@ This will provide more flexibility in the existing learning platform structures.
 
 
 
-**Chapter 2**
+# **Chapter 2**
 
-**Overall Description**
+## **Overall Description**
 
-**2.1	User Classes and Characteristics**
+### **2.1	User Classes and Characteristics**
 
 The system will be having 3 roles - Faculty, Student and Administrator.There will be a set of permissions associated with each role.
 
@@ -101,11 +104,11 @@ This role enables the user to create account, view all notes, upload,download no
 
 This role enables the user to manage users (create, edit and delete) besides performing other administrative tasks such as monitoring the system operation, editing system configuration etc.
 
-**2.2	User Needs**
+### **2.2	User Needs**
 
 Students and faculties needs are sharing notes,delete,download notes and create their profile, sending feedback and ask questions about their queries. Admin needs to track users,view pending notes,control the system.
 
-**2.3	Operating Environment**
+### **2.3	Operating Environment**
 •	Operating System Server: Window 10, Linux, UNIX.
 •	Client: Microsoft Internet Explorer or any web browser
 •	Back-End:Python,Sqlite database.
@@ -115,7 +118,7 @@ Students and faculties needs are sharing notes,delete,download notes and create 
 •	RAM: 4GB
 •	Hard Disk: 640TB
 
-**2.4	Constraints**
+### **2.4	Constraints**
 **2.4.1	Technology Constraints:**
 
 Proposed web application will be implemented with Python for front end design purpose For the database purpose, we can opt for Sqlite(database).
@@ -128,7 +131,7 @@ Since, this is a Web based application so it should work on major browsers like 
 
 Since, application is intended for the authenticated users only, so anonymous person should not be able to access and operate over the user data.
 
-**2.5	Assumptions**
+### **2.5	Assumptions**
  
 
 
@@ -136,36 +139,50 @@ Since, application is intended for the authenticated users only, so anonymous pe
 
 
 
-**Chapter 3**
+# **Chapter 3**
 
-**Requirements**
+## **Requirements**
 
-**3.1	Functional Requirements**
-User Story(features+ acceptance criteria):
-1.	As a user(Student/Faculty), I want to be able to register online ,so that I can create account and access the website.
+### **3.1	Functional Requirements**
+** User Story(features+ acceptance criteria):**
+1.	**As a user**(Student/Faculty), **I want to** be able to register online ,**so that** I can create account and access the website.
+**Acceptance criteria:**
+* User have to fill all the required information to create account. 
+* User will have to provide full name , email, contact no, student/teacher, password to submit the form.
+* User will receive a notification email after successful registration.
+2.	**As a user**(Student/Faculty), **I want to** upload notes, **so that** I can share them with others.
+**Acceptance criteria:**
+* User will select the file from device.
+* User will select file type(pdf,ppt,doc etc),branch,subject name and description of the notes.
+* Pressing submit button user will receive confirmation message.
+3. **As a user**(Student/Faculty), **I want to **view all/my notes, **so that** I can retrieve or reupload them. 
+**Acceptance criteria:**
+* User can access the notes after registration process. 
+* Registered User will see own uploaded and accepted file lists and other’s files .
+* User will see the details of files such as file owner email id, uploaded date, description , subject etc.
+4.	**As a user**(Student/Faculty), **I want to **download notes, **so that** I can collect them.
+**Acceptance criteria:**
+* Registered user can download notes by pressing download link.
+* User will be able to download file in (pdf,ppt,doc etc)format.
+5.	**As a user**(Student/Faculty), **I want to **search notes, **so that** I can find them quickly without wasting time.
+**Acceptance criteria:**
+* Registered user will search the notes with the file name and result will be shown if it matches any. 
+6.** As a user**(Student/Faculty), **I want to** delete,** so that** I can remove the file.
+**Acceptance criteria:**
+* Registered user will be able to delete his/her uploaded notes only . 
+* User can not be able to delete other notes as they are not uploaded by him.
+7.	**As a user**(Student/Faculty), **I want to** ask questions or pass comments, **so that** I can communicate with others. 
 Acceptance criteria:
-User have to fill all the required information to create account. User will have to provide full name , email, contact no, student/teacher, password to submit the form. User will receive a notification email after successful registration.
-2.	As a user(Student/Faculty), I want to upload notes, so that I can share them with others.
-Acceptance criteria:
-User will select the file from device ,select file type(pdf,ppt,doc etc),branch,subject name and description of the notes and pressing submit button user will receive confirmation message.
-3.3. As a user(Student/Faculty), I want to view all/my notes, so that I can edit them. Acceptance criteria:
-User can access the notes after registration process. Registered User will see own uploaded and accepted file lists and other’s files .User will see the details of files such as file owner email id, uploaded date, description , subject etc.
-4.	As a user(Student/Faculty), I want to download notes, so that I can use them.
-Acceptance criteria:
-Registered user can download notes by pressing download link.
-5.	As a user(Student/Faculty), I want to search notes, so that I can use them.
-Acceptance criteria:
-Registered user will search the notes with the file name and result will be shown if it matches any. 6 6.As a user(Student/Faculty), I want to delete, so that I can use them.
-Acceptance criteria:
-Registered user will be able to delete his/her uploaded notes only . User can not be able to delete other notes as they are not uploaded by him.
-7.	As a user(Student/Faculty), I want to ask questions or pass comments, so that I can communicate with others. Acceptance criteria:
-8.	As a user(Admin), I want to view notes, so that I can access them.
-Acceptance criteria:
+8.	**As a user**(Admin), **I want to** view notes, **so that **I can access them.
+**Acceptance criteria:**
  
-Admin can see all the notes(requested notes, pending notes lists, accepted, rejected notes). Can accep- t/delete requested notes. Accepted notes will be shown to other members. If ones note is rejected by admin which note does not see in view all notes, If admin again wants to accept the rejected notes admin can do and that time the note is shown in view all list.
+* Admin can see all the notes(requested notes, pending notes lists, accepted, rejected notes). 
+* Can accept/delete requested notes. 
+* Accepted notes will be shown to other members. 
+* If ones note is rejected by admin which note does not see in view all notes, If admin again wants to accept the rejected notes admin can do and that time the note is shown in view all list.
 9.	As a user(Admin), I want to view user information. Acceptance criteria:
 
-**3.2 Nonfunctional requirements**
+
 
 **3.2.1	Performance Requirements :**
 
