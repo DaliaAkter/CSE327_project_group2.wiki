@@ -15,10 +15,14 @@
 * Start each line with a # followed by a single space.
 * Separate paragraphs by a line containing a single #.
      Example: 
-             >  x = 5 
->               # This is a block comment
->               # Comment
+>  x = 5 
+>  # This is a block comment
+>  # Comment
 3. **Indentation:**
 * Use 4 consecutive spaces to indicate indentation.
 * Prefer spaces over tabs.
+> `x = 5`
+> `if (x > 3 and`
+>     `x < 10):`
+>     `print(x)`
 
