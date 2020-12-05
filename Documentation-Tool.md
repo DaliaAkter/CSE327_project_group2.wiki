@@ -5,7 +5,7 @@ Sphinx is a tool that makes it easy to create intelligent and beautiful document
 **Learning sources about Sphinx:**
 
 
-There are many online site to learn about Sphinx like as google, YouTube. Some sources are given below.
+There are many online site to learn about Sphinx like as google, YouTube. Some links are given below.
 
 https://www.sphinx-doc.org/en/master/
 
