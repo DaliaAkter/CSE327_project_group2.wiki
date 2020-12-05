@@ -10,5 +10,6 @@ To take decision about coding standard and documentation tool which we using in 
 **General item**
 
 1.Allocated two member to draw Use case diagrammed and their detail of each function.
+
 2.Allocated one member to data base schema. 
 
