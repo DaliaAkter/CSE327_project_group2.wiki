@@ -1,16 +1,14 @@
-# **Software Requirements Specification**
-
-# **for**
-
-# **Online Notes Sharing Site:Notebook**
+# **Software Requirements Specification for Online Notes Sharing Site:Notebook**
 
 **Prepared by** 
-Dalia Akter-1711120642
-Farjana Rahman Fahima-1721320642
-Afsana Yeasmin Riza-1721267042
+
+**Dalia Akter-1711120642**
+**Farjana Rahman Fahima-1721320642**
+**Afsana Yeasmin Riza-1721267042**
 
 November 20, 2020
-
+North South University
+Software Engineering (CSE - 327)
 
 
 
@@ -155,16 +153,16 @@ Since, application is intended for the authenticated users only, so anonymous pe
 * User will select the file from device.
 * User will select file type(pdf,ppt,doc etc),branch,subject name and description of the notes.
 * Pressing submit button user will receive confirmation message.
-3. **As a user**(Student/Faculty), **I want to **view all/my notes, **so that** I can retrieve or reupload them. 
+3. **As a user**(Student/Faculty), **I want to ** view all/my notes, **so that** I can retrieve or reupload them. 
 **Acceptance criteria:**
 * User can access the notes after registration process. 
 * Registered User will see own uploaded and accepted file lists and other’s files .
 * User will see the details of files such as file owner email id, uploaded date, description , subject etc.
-4.	**As a user**(Student/Faculty), **I want to **download notes, **so that** I can collect them.
+4.	**As a user**(Student/Faculty), **I want to ** download notes, **so that** I can collect them.
 **Acceptance criteria:**
 * Registered user can download notes by pressing download link.
 * User will be able to download file in (pdf,ppt,doc etc)format.
-5.	**As a user**(Student/Faculty), **I want to **search notes, **so that** I can find them quickly without wasting time.
+5.	**As a user**(Student/Faculty), **I want to ** search notes, **so that** I can find them quickly without wasting time.
 **Acceptance criteria:**
 * Registered user will search the notes with the file name and result will be shown if it matches any. 
 6.** As a user**(Student/Faculty), **I want to** delete,** so that** I can remove the file.
