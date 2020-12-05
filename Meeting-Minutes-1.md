@@ -23,7 +23,7 @@ End Time: 11:00 pm
 Research Coding Standards
 
 Allocated team members: 
-AYR
+AYR,DA,FRF
 
 Deadline: 
 06.12.2020                	                            
