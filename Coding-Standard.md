@@ -1,7 +1,7 @@
 # **Python Coding Standards**
 
 
-1.** Naming Conventions:**
+1. **Naming Conventions:**
 * **Function: ** Use a lowercase word or words. Separate words by underscores to improve readability.
       Example: function, this_function.
 * **Method:** Use a lowercase word or words. Separate words by underscores to improve readability.
