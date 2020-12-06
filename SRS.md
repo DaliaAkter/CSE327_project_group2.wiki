@@ -167,7 +167,7 @@ Since, application is intended for the authenticated users only, so anonymous pe
 * User will select the file from device.
 * User will select file type(pdf,ppt,doc etc),branch,subject name and description of the notes.
 * Pressing submit button user will receive confirmation message.
-3. **As a user**(Student/Faculty), **I want to** view all/my notes, **so that** I can retrieve or reupload them. 
+3. **As a user**(Student/Faculty), **I want to** view all/my notes, **so that** I can retrieve or re-upload them. 
 
 
 **Confirmation:**
@@ -184,10 +184,10 @@ Since, application is intended for the authenticated users only, so anonymous pe
 
 
 **Confirmation:**
-* Registered user will search the notes with the file name and result will be shown if it matches any.
-6.      **As a user**(Student/Faculty), **I want to** delete my notes, **so that** I can remove files.
- 
-     
+* Registered user will search the notes with the file name and result will be shown if the searches matched any.
+ 6.     **As a user**(Student/Faculty), **I want to** delete my notes, **so that** I can remove files.
+
+
 **Confirmation:**
 * Registered user will be able to delete his/her uploaded notes only . 
 * User can not be able to delete other notes as they are not uploaded by him.
