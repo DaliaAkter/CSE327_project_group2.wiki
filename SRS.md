@@ -80,7 +80,8 @@ This will provide more flexibility in the existing learning platform structures.
 
 ### **1.5	Risk Definition**
  
-
+* Poor internet connection can disrupt web browsing.
+* Too many server request can cause server down.
 
 
 
@@ -111,14 +112,15 @@ This role enables the user to manage users (create, edit and delete) besides per
 Students and faculties needs are sharing notes,delete,download notes and create their profile, sending feedback and ask questions about their queries. Admin needs to track users,view pending notes,control the system.
 
 ### **2.3	Operating Environment**
-•	Operating System Server: Window 10, Linux, UNIX.
-•	Client: Microsoft Internet Explorer or any web browser
-•	Back-End:Python,Sqlite database.
-•	Front-End: HTML,CSS,BOOTSTRAP,JAVASCRIPT.
+
+* Operating System Server: Window 10, Linux, UNIX.
+* Client: Microsoft Internet Explorer or any web browser
+* Back-End:Python,Sqlite database.
+* Front-End: HTML,CSS,BOOTSTRAP,JAVASCRIPT.
  
-•	Processor: Intel Core i5
-•	RAM: 4GB
-•	Hard Disk: 640TB
+* Processor: Intel Core i5
+* RAM: 4GB
+* Hard Disk: 640TB
 
 ### **2.4	Constraints**
 **2.4.1	Technology Constraints:**
@@ -134,7 +136,11 @@ Since, this is a Web based application so it should work on major browsers like 
 Since, application is intended for the authenticated users only, so anonymous person should not be able to access and operate over the user data.
 
 ### **2.5	Assumptions**
- 
+
+* Users have proper internet connection.
+* Users can read and write English.
+* Users have smart devices.
+* Users are familiar with web browsing.
 
 
 
@@ -148,35 +154,51 @@ Since, application is intended for the authenticated users only, so anonymous pe
 ### **3.1	Functional Requirements**
 ** User Story(features+ acceptance criteria):**
 1.	**As a user**(Student/Faculty), **I want to** be able to register online ,**so that** I can create account and access the website.
-**Acceptance criteria:**
+
+
+**Confirmation:**
 * User have to fill all the required information to create account. 
 * User will have to provide full name , email, contact no, student/teacher, password to submit the form.
 * User will receive a notification email after successful registration.
 2.	**As a user**(Student/Faculty), **I want to** upload notes, **so that** I can share them with others.
-**Acceptance criteria:**
+
+
+**Confirmation:**
 * User will select the file from device.
 * User will select file type(pdf,ppt,doc etc),branch,subject name and description of the notes.
 * Pressing submit button user will receive confirmation message.
-3. **As a user**(Student/Faculty), **I want to ** view all/my notes, **so that** I can retrieve or reupload them. 
+3. **As a user**(Student/Faculty), **I want to** view all/my notes, **so that** I can retrieve or reupload them. 
+
+
 **Acceptance criteria:**
 * User can access the notes after registration process. 
 * Registered User will see own uploaded and accepted file lists and other’s files .
 * User will see the details of files such as file owner email id, uploaded date, description , subject etc.
-4.	**As a user**(Student/Faculty), **I want to ** download notes, **so that** I can collect them.
-**Acceptance criteria:**
+4.	**As a user**(Student/Faculty),**I want to** download notes, **so that** I can access them offline and print them.
+
+
+**Confirmation:**
 * Registered user can download notes by pressing download link.
 * User will be able to download file in (pdf,ppt,doc etc)format.
 5.	**As a user**(Student/Faculty), **I want to ** search notes, **so that** I can find them quickly without wasting time.
-**Acceptance criteria:**
+
+
+**Confirmation:**
 * Registered user will search the notes with the file name and result will be shown if it matches any. 
-6.** As a user**(Student/Faculty), **I want to** delete,** so that** I can remove the file.
-**Acceptance criteria:**
+6.      **As a user**(Student/Faculty), **I want to** delete, **so that** I can remove the file.
+
+
+**Confirmation:**
 * Registered user will be able to delete his/her uploaded notes only . 
 * User can not be able to delete other notes as they are not uploaded by him.
 7.	**As a user**(Student/Faculty), **I want to** ask questions or pass comments, **so that** I can communicate with others. 
-Acceptance criteria:
-8.	**As a user**(Admin), **I want to** view notes, **so that **I can access them.
-**Acceptance criteria:**
+
+
+**Confirmation:**
+8.	**As a user**(Admin), **I want to** view notes, **so that** I can access them.
+
+
+**Confirmation:**
  
 * Admin can see all the notes(requested notes, pending notes lists, accepted, rejected notes). 
 * Can accept/delete requested notes. 
@@ -184,7 +206,7 @@ Acceptance criteria:
 * If ones note is rejected by admin which note does not see in view all notes, If admin again wants to accept the rejected notes admin can do and that time the note is shown in view all list.
 9.	As a user(Admin), I want to view user information. Acceptance criteria:
 
-
+### **3.2      Non Functional Requirements**
 
 **3.2.1	Performance Requirements :**
 
