@@ -170,7 +170,7 @@ Since, application is intended for the authenticated users only, so anonymous pe
 3. **As a user**(Student/Faculty), **I want to** view all/my notes, **so that** I can retrieve or reupload them. 
 
 
-**Acceptance criteria:**
+**Confirmation:**
 * User can access the notes after registration process. 
 * Registered User will see own uploaded and accepted file lists and other’s files .
 * User will see the details of files such as file owner email id, uploaded date, description , subject etc.
@@ -193,8 +193,8 @@ Since, application is intended for the authenticated users only, so anonymous pe
 * User can not be able to delete other notes as they are not uploaded by him.
 7.	**As a user**(Student/Faculty), **I want to** ask questions or pass comments, **so that** I can communicate with others. 
 
-
 **Confirmation:**
+
 8.	**As a user**(Admin), **I want to** view notes, **so that** I can access them.
 
 
