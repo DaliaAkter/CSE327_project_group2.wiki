@@ -184,10 +184,10 @@ Since, application is intended for the authenticated users only, so anonymous pe
 
 
 **Confirmation:**
-* Registered user will search the notes with the file name and result will be shown if it matches any. 
-6.      **As a user**(Student/Faculty), **I want to** delete, **so that** I can remove the file.
-
-
+* Registered user will search the notes with the file name and result will be shown if it matches any.
+6.      **As a user**(Student/Faculty), **I want to** delete my notes, **so that** I can remove files.
+ 
+     
 **Confirmation:**
 * Registered user will be able to delete his/her uploaded notes only . 
 * User can not be able to delete other notes as they are not uploaded by him.
