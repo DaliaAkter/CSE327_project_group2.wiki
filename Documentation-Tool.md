@@ -11,8 +11,6 @@ Link:https://youtu.be/J00rWrfn5OM
 
 ![image](https://github.com/DaliaAkter/CSE327_project_group2/commit/94b061e265b7120ade188c3888a7c35e5c331e2a)
 
-**Source code of documentation tool Sphinx**
 
-https://github.com/DaliaAkter/CSE327_project_group2/commit/8302c6cae9537e8bfb9eda678cdae6f61b4cc812
 
 
