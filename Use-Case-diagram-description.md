@@ -176,9 +176,104 @@
 
 2. Admin should read the notes it is good or bed.
 
-**Post condition: **
+**Post condition:**
 
 1. Admin can delete the notes.
+
+**Tittle: Search**
+
+**Actor:** Student, Teacher.
+
+**Scenario:**
+
+1. Student and teacher can search the notes.
+
+**Pre condition:**
+
+1. Student must have logged in the website to search the notes.
+
+2. Teacher must have logged in the website to search the notes.
+
+3. Student should have the knowledge how they can search the notes.
+
+4. Teacher should have the knowledge how they can search the notes.
+
+5. They must have good internet connection.
+
+**Post condition:**
+
+1. Student can search the notes when they want to view the notes.
+
+2. Teacher can search the notes when they want to view the notes.
+
+**Tittle: Edit profile** 
+
+**Actor:** Student, Teacher.
+
+**Scenario:**
+
+1. Student can edit his or her profile.
+
+2. Teacher can edit his or her profile.
+
+3. Student can change their password and update status.
+
+4. Teacher can change their password and update status.
+
+**Pre condition:**
+
+1. Student must log in and registered  the website.
+
+2. Teacher must log in and registered  the website.
+
+**Post Condition:**
+
+1. Student successfully change password and update his or her profile.
+
+2. Teacher successfully change password and update his or her profile.
+
+**Tittle: Contact us**
+
+Actor: Student, Teacher.
+
+**Scenario:**
+
+1. Student and teacher know about our website , location and contact with us.
+
+**Pre condition:**
+
+1.Student and teacher should visit our website.
+
+**Post condition:**
+
+1. Student and teacher can easily contact with us.
+
+**Tittle: Log out**
+
+**Actor:** Student, Teacher.
+
+**Scenario:**
+
+1. Student and teacher log out from the site.
+
+**Pre condition:**
+
+1. They must log in the site.
+
+**Post condition:**
+
+1. Student can successfully log out from the site.
+
+2. Teacher can successfully log out from the site.
+
+
+
+ 
+
+
+
+
+
 
 
 
