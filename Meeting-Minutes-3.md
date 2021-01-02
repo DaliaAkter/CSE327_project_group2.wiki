@@ -1,5 +1,5 @@
 Date:02.01.2021
-## Meeting members: DA,FRF,AYR
+Meeting members: DA,FRF,AYR
 
 ## Decision:
 
@@ -12,7 +12,7 @@ Date:02.01.2021
 2. Complete our front end coding.
 3. Assign Two functions to each member. 
 4. Complete our code for each functions.
-5. Completing function with each unit test(PyTest)
+5. Test at least one function of each member individually with unit testing tool(PyTest).
 
 Deadline:13.01.2021
 
