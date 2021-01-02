@@ -1,9 +1,11 @@
-Information Updates Date:02.01.2021
+## Meeting Date:02.01.2021
 
-Information Update Next some days up to 5th January we are working over unit testing tool.
+## Information Update:
+* For next 1 week we are going to work on our front end over unit testing tool.
 
-Decision To take decision about which unit testing tool we use in our project.
+## Decision To take:
+* Decision about which unit testing tool we are going to use in our project.
 
-General item
+## General item:
 
-1.Allocated each member to do their function using unit testing tool.
+1. Each member should select two functions and start coding.
