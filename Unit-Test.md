@@ -4,17 +4,17 @@ PyTest is a testing framework which allows to write test codes using python. is 
 	
 # **PyTest fixtures**
 pytest fixtures offer dramatic improvements over the classic xUnit style of setup/teardown functions:
-•	fixtures have explicit names and are activated by declaring their use from test functions, modules, classes or whole projects.
-•	fixtures are implemented in a modular manner, as each fixture name triggers a fixture function which can itself use other fixtures.
-•	fixture management scales from simple unit to complex functional testing, allowing to parametrize fixtures and tests according to configuration and component options, or to re-use fixtures across function, class, module or whole test session scopes.
+* fixtures have explicit names and are activated by declaring their use from test functions, modules, classes or whole projects.
+* fixtures are implemented in a modular manner, as each fixture name triggers a fixture function which can itself use other fixtures.
+* fixture management scales from simple unit to complex functional testing, allowing to parametrize fixtures and tests according to configuration and component options, or to re-use fixtures across function, class, module or whole test session scopes.
 # **Test case**
- Pytest provides a class, Test Case, which may be used to create new test cases.
+Pytest provides a class, Test Case, which may be used to create new test cases.
 # **Basic Example**
 If  we want to write a test that depends on a command line option. Here is a basic pattern to achieve this:
-  content of test_sample.py
+content of test_sample.py
 def test_answer(cmdopt):
-    if cmdopt == "type1":
-        print("first")
+if cmdopt == "type1":
+ print("first")
     elif cmdopt == "type2":
         print("second")
     assert 0  # to see what was printed
@@ -37,20 +37,20 @@ def cmdopt(request):
 
 #**Basic Pytest Usage**
 
-  •Import pytest
-  •Test name must start with test_
-  •To run the test, Have to execute the pytest command:
+* Import pytest
+* Test name must start with test_
+* To run the test, Have to execute the pytest command:
 An example is given bellow: 
- test_capitalize.py
+ `test_capitalize.py`
 
-def capital_case(x):
-    return x.capitalize()
+`def capital_case(x):`
+    `return x.capitalize()`
 
-def test_capital_case():
-    assert capital_case('semaphore') == 'Semaphore'
+`def test_capital_case():`
+    `assert capital_case('semaphore') == 'Semaphore'`
 
 # **Test Class**
-    wallet.py
+ ### wallet.py
 
 class InsufficientAmount(Exception):
     pass
