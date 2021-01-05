@@ -11,7 +11,7 @@ pytest fixtures offer dramatic improvements over the classic xUnit style of setu
  Pytest provides a class, Test Case, which may be used to create new test cases.
 #**Basic Example**
 If  we want to write a test that depends on a command line option. Here is a basic pattern to achieve this:
- # content of test_sample.py
+  content of test_sample.py
 def test_answer(cmdopt):
     if cmdopt == "type1":
         print("first")
@@ -19,13 +19,14 @@ def test_answer(cmdopt):
         print("second")
     assert 0  # to see what was printed
 For this to work we need to add a command line option and provide the cmdopt through a fixture function:
- # content of conftest.py
+  content of conftest.py
 import pytest
 
 
 def pytest_addoption(parser):
     parser.addoption(
-        "--cmdopt", action="store", default="type1", help="my option: type1 or type2"
+        "--cmdopt"
+, action="store", default="type1", help="my option: type1 or type2"
     )
 
 
@@ -35,11 +36,12 @@ def cmdopt(request):
 
 
 #**Basic Pytest Usage**
+
 •	Import pytest
 •	Test name must start with test_
 •	To run the test, Have to execute the pytest command:
 An example is given bellow: 
- # test_capitalize.py
+ test_capitalize.py
 
 def capital_case(x):
     return x.capitalize()
@@ -48,7 +50,7 @@ def test_capital_case():
     assert capital_case('semaphore') == 'Semaphore'
 
 #**Test Class**
- # wallet.py
+  wallet.py
 
 class InsufficientAmount(Exception):
     pass
