@@ -14,8 +14,8 @@ If  we want to write a test that depends on a command line option. Here is a bas
 content of test_sample.py
 def test_answer(cmdopt):
 if cmdopt == "type1":
- print("first")
-    elif cmdopt == "type2":
+       print("first")
+else if cmdopt == "type2":
         print("second")
     assert 0  # to see what was printed
 For this to work we need to add a command line option and provide the cmdopt through a fixture function:
@@ -40,14 +40,14 @@ def cmdopt(request):
 * Import pytest
 * Test name must start with test_
 * To run the test, Have to execute the pytest command:
-An example is given bellow: 
- `test_capitalize.py`
+An example is given bellow:
+test_capitalize.py
 
-`def capital_case(x):`
-    `return x.capitalize()`
+> def capital_case(x):
+>     return x.capitalize()
 
-`def test_capital_case():`
-    `assert capital_case('semaphore') == 'Semaphore'`
+> def test_capital_case():
+>     assert capital_case('semaphore') == 'Semaphore'
 
 # **Test Class**
  ### wallet.py
