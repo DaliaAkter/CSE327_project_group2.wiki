@@ -37,9 +37,9 @@ def cmdopt(request):
 
 #**Basic Pytest Usage**
 
-•	Import pytest
-•	Test name must start with test_
-•	To run the test, Have to execute the pytest command:
+  •Import pytest
+  •Test name must start with test_
+  •To run the test, Have to execute the pytest command:
 An example is given bellow: 
  test_capitalize.py
 
@@ -49,8 +49,8 @@ def capital_case(x):
 def test_capital_case():
     assert capital_case('semaphore') == 'Semaphore'
 
-#**Test Class**
-  wallet.py
+# **Test Class**
+    wallet.py
 
 class InsufficientAmount(Exception):
     pass
