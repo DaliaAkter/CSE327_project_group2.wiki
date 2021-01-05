@@ -9,7 +9,7 @@ pytest fixtures offer dramatic improvements over the classic xUnit style of setu
 •	fixture management scales from simple unit to complex functional testing, allowing to parametrize fixtures and tests according to configuration and component options, or to re-use fixtures across function, class, module or whole test session scopes.
 # **Test case**
  Pytest provides a class, Test Case, which may be used to create new test cases.
-#**Basic Example**
+# **Basic Example**
 If  we want to write a test that depends on a command line option. Here is a basic pattern to achieve this:
   content of test_sample.py
 def test_answer(cmdopt):
