@@ -52,7 +52,7 @@ test_capitalize.py
 ```
 
 # **Test Class**
-  # wallet.py
+    wallet.py
 
 class InsufficientAmount(Exception):
     pass
