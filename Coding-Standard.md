@@ -31,6 +31,5 @@ if (x > 3 and
 ....x < 10):
 ....#Both conditions satisfied
 ....print(x)
-```
 
 
