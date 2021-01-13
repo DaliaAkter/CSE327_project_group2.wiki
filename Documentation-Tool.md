@@ -7,8 +7,19 @@ Click the link given below to watch the tutorial of installation of Sphinx.
 
 [How to install](https://youtu.be/J00rWrfn5OM)
 
-## S 
+## Sphinx Docstring Format:
 
+
+"""[Summary]
+
+:param [ParamName]: [ParamDescription], defaults to [DefaultParamVal]
+:type [ParamName]: [ParamType](, optional)
+...
+:raises [ErrorType]: [ErrorDescription]
+...
+:return: [ReturnDescription]
+:rtype: [ReturnType]
+"""
 
 
 
