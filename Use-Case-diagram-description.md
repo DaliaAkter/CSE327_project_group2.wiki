@@ -134,33 +134,31 @@
 
 2. Teacher successfully upload their notes, slides, pdf and resources.
 
-**Tittle: Download notes**
+**Tittle: Pending notes**
 
 **Actor:** Student, Teacher.
 
 **Scenario:**
 
-1. Student can download the notes.
+1. The uploaded notes by the user will be in pending status.
 
-2. Teacher also can download the notes if they want.
-
+2. Admin can accept or reject the pending notes.
+3. Accepted notes will be viewed by every user.
 **Precondition:**
 
-1. Student must have logged in the website to download the notes.
+1. User must have a registered account.
 
-2. Teacher must have logged in the website to download the notes.
+2. User must have to visit the upload webpage of the website.
 
-3. Student should have the knowledge how they can download the notes.
+3. User should have the knowledge how they can upload notes.
 
-4. Teacher should have the knowledge how they can download the notes.
 
 5. They must have good internet connection.
 
 **Post condition:**
 
-1. Student succeefully download the notes if they are registered and logged in the website.
+1. User will get the status after the pending notes get accepted by the admin like "successfully uploaded".
 
-2. Teacher succeefully download the notes if they are registered and logged in the website.
 
 **Tittle: Delete notes**
 
